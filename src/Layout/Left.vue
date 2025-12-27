@@ -3,9 +3,18 @@
 import MenuItem from "./MenuItem.vue";
 
 const list = [
-  {name: "Home"},
-  {name: "About"},
-  {name: "Contact"},
+  {
+    name: "Home",
+    path: "/",
+  },
+  {
+    name: "About",
+    path: "/about",
+  },
+  {
+    name: "Contact",
+    path: "/contact",
+  },
 ]
 </script>
 

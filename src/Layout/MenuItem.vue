@@ -1,18 +1,28 @@
 <script setup lang="ts">
+import {useRouter} from 'vue-router'
+
+const router = useRouter()
+
 interface List {
   name: string
+  // 路由路径
+  path: string
 }
 
 const props = defineProps<{
   list: List[]
 }>()
+
+function to(url: string) {
+  router.push(url)
+}
 </script>
 
 <template>
-<div class="menu-item" v-for="item in props.list">
-  <div class="icon"></div>
-  <div class="text">{{ item.name }}</div>
-</div>
+  <div class="menu-item" v-for="item in props.list" @click="to(item.path)">
+    <div class="icon"></div>
+    <div class="text">{{ item.name }}</div>
+  </div>
 </template>
 
 <style scoped>
