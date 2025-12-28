@@ -16,7 +16,12 @@ const routes = [
         path: '/contact',
         name: 'Contact',
         component: () => import('../pages/Contact.vue')
-    }
+    },
+    {
+        path: '/users',
+        name: 'Users',
+        component: () => import('../pages/Users.vue')
+    },
 ]
 
 const router = createRouter({

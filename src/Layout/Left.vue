@@ -15,6 +15,10 @@ const list = [
     name: "Contact",
     path: "/contact",
   },
+  {
+    name: "Users",
+    path: "/users",
+  },
 ]
 </script>
 
